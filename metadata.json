@@ -1,0 +1,6 @@
+{
+  "name": "Ummu Sendy Laundry",
+  "description": "Website resmi Ummu Sendy Laundry — usaha laundry satuan, kiloan, dan dry cleaning yang mengedepankan nilai-nilai Islam di Jakarta Timur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
